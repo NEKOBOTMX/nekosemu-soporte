@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soporte de Nekos Emu · Nekos Emu Support</title>
+<meta name="description" content="Ayuda para importar juegos, guardar partidas, traducir y usar mandos en Nekos Emu para iPhone y iPad.">
+<style>
+  :root { color-scheme: light dark; --bg: #fff; --text: #241b2b; --soft: #64586d; --line: #e4dbe9; --accent: #9a1fb3; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #130e17; --text: #f1eaf4; --soft: #b3a5bc; --line: #35293d; --accent: #e78bfa; } }
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 720px; padding: 40px 20px 60px; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, system-ui, sans-serif; overflow-wrap: break-word; }
+  a { color: var(--accent); }
+  h1 { font-size: 1.8em; line-height: 1.2; margin: 0 0 .4em; }
+  h2 { font-size: 1.2em; margin: 2em 0 .3em; }
+  nav { margin-bottom: 2.4em; }
+  nav a { display: inline-block; padding: .5em 0; margin-right: 1.4em; }
+  details { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; padding: .8em 0; font-weight: 600; }
+  details > :last-child { margin-bottom: 1.2em; }
+  li { margin: .35em 0; }
+  section + section { margin-top: 4.5em; padding-top: 3em; border-top: 1px solid var(--line); }
+  .soft, footer { color: var(--soft); }
+  footer { margin-top: 4em; font-size: .9em; }
+</style>
+</head>
+<body>
+
+<nav aria-label="Idioma / Language"><a href="#es">Español</a><a href="#en" lang="en">English</a></nav>
+
+<section id="es">
+<h1>Soporte de Nekos Emu</h1>
+<p>Nekos Emu abre en tu iPhone o iPad los juegos que ya tienes. Aquí están las dudas más comunes; si la tuya no aparece, <a href="#contacto">escríbenos</a>.</p>
+<p class="soft">Requiere iOS 16 o iPadOS 16, o posterior. La traducción de Apple requiere iOS 26 o iPadOS 26.</p>
+
+<h2>Importar juegos</h2>
+<details open><summary>¿Cómo importo un juego?</summary>
+<ol><li>Guarda el juego en la app Archivos, como carpeta o como ZIP.</li><li>En Nekos Emu, toca <b>+</b> y luego <b>Acepto e importar</b>.</li><li>Elige la carpeta o el ZIP y espera a que aparezca en la biblioteca.</li></ol></details>
+<details><summary>¿Qué juegos funcionan?</summary>
+<p>Juegos de RPG Maker MV y MZ, Ren'Py 7 y 8, TyranoScript y HTML5. No todos son compatibles: los que dependen de complementos nativos de Windows pueden no abrir o fallar en algunas partes.</p>
+<p>RPG Maker XP, VX y VX Ace no son compatibles.</p></details>
+<details><summary>No puedo importar mi archivo</summary>
+<ul><li><b>Es RAR o 7z:</b> extráelo en una computadora e importa la carpeta, o vuelve a comprimirlo como ZIP.</li><li><b>El ZIP tiene contraseña o está partido en varios archivos:</b> extráelo en una computadora e importa la carpeta.</li><li><b>Falta espacio:</b> necesitas libre el tamaño del juego más 512 MB.</li><li><b>Pesa más de 8 GB al extraerlo:</b> no se puede importar como ZIP.</li><li><b>No encuentra el juego:</b> elige la carpeta principal, la que contiene <code>index.html</code>, <code>www</code> o <code>game</code>.</li></ul></details>
+<details><summary>¿Dónde consigo juegos?</summary>
+<p>Nekos Emu no incluye, vende ni descarga juegos, y no podemos enviarte ninguno ni decirte dónde bajarlos. Usa sólo archivos que tengas derecho a usar.</p></details>
+
+<h2>Partidas guardadas</h2>
+<details><summary>¿Cómo hago un respaldo?</summary>
+<ol><li>Guarda la partida dentro del juego.</li><li>En la biblioteca, mantén presionado el juego y toca <b>Información</b>.</li><li>Toca <b>Exportar respaldo</b> y guárdalo fuera de la app, por ejemplo en iCloud Drive.</li></ol>
+<p>Para recuperarlo, usa <b>Importar respaldo</b> en esa misma pantalla.</p></details>
+<details><summary>¿Pierdo mis partidas si borro la app?</summary>
+<p><b>Sí.</b> Al borrar Nekos Emu se borran sus juegos y partidas. Exporta antes un respaldo de cada juego.</p></details>
+
+<h2>Controles y pantalla</h2>
+<details><summary>¿Cómo cambio los botones?</summary>
+<p>Durante la partida toca <b>•••</b> y luego <b>Mando virtual</b>. Puedes moverlos y cambiar su tamaño y opacidad. En los juegos de Ren'Py se juega tocando la pantalla.</p></details>
+<details><summary>¿Puedo usar un mando físico?</summary>
+<p>Sí, en juegos de RPG Maker, TyranoScript y HTML5. Conéctalo en Ajustes → Bluetooth de tu dispositivo antes de abrir el juego.</p></details>
+<details><summary>¿Cómo juego en vertical?</summary>
+<p>En iPhone, toca <b>•••</b> y desactiva <b>Girar a horizontal</b>. En iPad el juego sigue la posición de la tablet.</p></details>
+
+<h2>Traducción</h2>
+<details><summary>¿Cómo traduzco un juego?</summary>
+<ol><li>En la biblioteca, toca el icono de traducción, junto a <b>+</b>.</li><li>Activa <b>Traducción automática</b> y elige los idiomas.</li><li>Toca <b>Preparar idiomas sin conexión</b> y acepta la descarga.</li><li>Sal del juego, si estaba abierto, y vuelve a entrar.</li></ol>
+<p>También puedes usar DeepL con tu propia clave o un servidor LibreTranslate. En ese caso se envían fragmentos de diálogo a ese servicio, y sólo si activas <b>Permitir traducción en línea</b>.</p></details>
+<details><summary>El idioma no se descarga</summary>
+<p>Toca <b>Abrir el traductor del sistema</b> y descárgalo desde ahí. Comprueba también que tengas unos 500 MB libres.</p></details>
+
+<h2>Si algo falla</h2>
+<details><summary>El juego se queda en negro o se cierra</summary>
+<ol><li>Espera un poco: el primer arranque puede tardar, sobre todo en Ren'Py.</li><li>Cierra Nekos Emu por completo y vuelve a abrirlo.</li><li>Comprueba que el juego funcione en una computadora.</li><li>Si sigue igual, escríbenos con los datos de abajo.</li></ol></details>
+<details><summary>No puedo abrir otro juego de Ren'Py</summary>
+<p>Guarda y sal desde el menú del propio juego. Si el otro no abre, cierra Nekos Emu por completo y vuelve a entrar.</p></details>
+
+<h2 id="contacto">Contacto</h2>
+<p>Escribe a <a href="mailto:BmoreTraducciones@hotmail.com?subject=Soporte%20Nekos%20Emu">BmoreTraducciones@hotmail.com</a> e incluye:</p>
+<ul><li>Tu modelo de iPhone o iPad y la versión de iOS.</li><li>La versión de Nekos Emu, que está en <b>Ajustes</b>.</li><li>El nombre del juego, su motor y qué estabas haciendo.</li><li>El <b>Registro de errores</b>, si el juego muestra el botón <b>•••</b>: ábrelo ahí y toca <b>Copiar</b>.</li></ul>
+<p>No envíes los archivos del juego, contraseñas ni claves de DeepL.</p>
+<p><a href="https://nekobotmx.github.io/nekosemu-privacidad/">Política de privacidad</a></p>
+</section>
+
+<section id="en" lang="en">
+<h1>Nekos Emu Support</h1>
+<p>Nekos Emu opens the games you already have on your iPhone or iPad. These are the most common questions; if yours isn't here, <a href="#contact">write to us</a>.</p>
+<p class="soft">Requires iOS 16 or iPadOS 16, or later. Apple's translation requires iOS 26 or iPadOS 26.</p>
+
+<h2>Importing games</h2>
+<details open><summary>How do I import a game?</summary>
+<ol><li>Save the game in the Files app, as a folder or a ZIP.</li><li>In Nekos Emu, tap <b>+</b> and then <b>Agree and import</b>.</li><li>Choose the folder or ZIP and wait for it to appear in your library.</li></ol></details>
+<details><summary>Which games work?</summary>
+<p>RPG Maker MV and MZ, Ren'Py 7 and 8, TyranoScript and HTML5 games. Not every game is compatible: games that rely on native Windows plug-ins may not open, or parts of them may fail.</p>
+<p>RPG Maker XP, VX and VX Ace are not supported.</p></details>
+<details><summary>I can't import my file</summary>
+<ul><li><b>It's a RAR or 7z:</b> extract it on a computer and import the folder, or compress it again as a ZIP.</li><li><b>The ZIP has a password or is split into several files:</b> extract it on a computer and import the folder.</li><li><b>Not enough space:</b> you need the size of the game plus 512 MB free.</li><li><b>It's larger than 8 GB when extracted:</b> it can't be imported as a ZIP.</li><li><b>The game isn't found:</b> choose the main folder, the one containing <code>index.html</code>, <code>www</code> or <code>game</code>.</li></ul></details>
+<details><summary>Where can I get games?</summary>
+<p>Nekos Emu does not include, sell or download games, and we can't send you any or tell you where to download them. Only use files you have the right to use.</p></details>
+
+<h2>Saves</h2>
+<details><summary>How do I make a backup?</summary>
+<ol><li>Save your progress inside the game.</li><li>In the library, touch and hold the game and tap <b>Info</b>.</li><li>Tap <b>Export backup</b> and keep it outside the app, for example in iCloud Drive.</li></ol>
+<p>To restore it, use <b>Import backup</b> on the same screen.</p></details>
+<details><summary>Do I lose my saves if I delete the app?</summary>
+<p><b>Yes.</b> Deleting Nekos Emu deletes its games and saves. Export a backup of each game first.</p></details>
+
+<h2>Controls and display</h2>
+<details><summary>How do I change the buttons?</summary>
+<p>While playing, tap <b>•••</b> and then <b>Virtual gamepad</b>. You can move the buttons and change their size and opacity. Ren'Py games are played by touching the screen.</p></details>
+<details><summary>Can I use a physical controller?</summary>
+<p>Yes, with RPG Maker, TyranoScript and HTML5 games. Connect it in your device's Settings → Bluetooth before opening the game.</p></details>
+<details><summary>How do I play in portrait?</summary>
+<p>On iPhone, tap <b>•••</b> and turn off <b>Rotate to landscape</b>. On iPad the game follows the way you hold it.</p></details>
+
+<h2>Translation</h2>
+<details><summary>How do I translate a game?</summary>
+<ol><li>In the library, tap the translation icon next to <b>+</b>.</li><li>Turn on <b>Automatic translation</b> and choose the languages.</li><li>Tap <b>Prepare languages for offline use</b> and accept the download.</li><li>If the game was open, leave it and open it again.</li></ol>
+<p>You can also use DeepL with your own key, or a LibreTranslate server. In that case dialogue fragments are sent to that service, and only if you turn on <b>Allow online translation</b>.</p></details>
+<details><summary>The language won't download</summary>
+<p>Tap <b>Open the system translator</b> and download it from there. Also check that you have about 500 MB free.</p></details>
+
+<h2>If something goes wrong</h2>
+<details><summary>The game stays black or closes</summary>
+<ol><li>Wait a little: the first launch can take a while, especially with Ren'Py.</li><li>Close Nekos Emu completely and open it again.</li><li>Check that the game works on a computer.</li><li>If nothing changes, write to us with the details below.</li></ol></details>
+<details><summary>I can't open another Ren'Py game</summary>
+<p>Save and quit from the game's own menu. If the other game doesn't open, close Nekos Emu completely and open it again.</p></details>
+
+<h2 id="contact">Contact</h2>
+<p>Write to <a href="mailto:BmoreTraducciones@hotmail.com?subject=Nekos%20Emu%20support">BmoreTraducciones@hotmail.com</a> and include:</p>
+<ul><li>Your iPhone or iPad model and iOS version.</li><li>Your Nekos Emu version, shown in <b>Settings</b>.</li><li>The name of the game, its engine and what you were doing.</li><li>The <b>Error log</b>, if the game shows the <b>•••</b> button: open it there and tap <b>Copy</b>.</li></ul>
+<p>Please don't send game files, passwords or DeepL keys.</p>
+<p><a href="https://nekobotmx.github.io/nekosemu-privacidad/">Privacy policy</a> (in Spanish)</p>
+</section>
+
+<footer>Nekos Emu — NEKOBOT</footer>
+</body>
+</html>
